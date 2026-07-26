@@ -82,12 +82,14 @@ python os_simulator_black.py
 5. Click **Run Simulation** to view the memory state and page fault statistics
 
 ## Project Structure
+```text
 os-simulator/
 │
-├── os_simulator_black.py # Main application file
-├── requirements.txt # Python dependencies
-├── README.md # Project documentation
-└── screenshots/ # (optional) UI screenshots
+├── main.py   
+├── idea     
+├── README.md             
+└── Final project report: OS PROJECT/OS FINAL PROJECT REPORT.pdf          
+```
 ## Concepts Demonstrated
 
 | Concept | Implementation |
